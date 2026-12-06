@@ -4,7 +4,7 @@ const LINES = [
     out: "Rounak Saha — full-stack developer\nbased in Kolkata, India",
   },
   { prompt: "stack --primary", out: "React · Node.js · Express · MongoDB" },
-  { prompt: "status", out: "Technical Developer @ Trimplin Group" },
+  { prompt: "status", out: "ex-employee @ Trimplin Group (2 years Technical Developer) " },
 ];
 
 const GREETINGS = [

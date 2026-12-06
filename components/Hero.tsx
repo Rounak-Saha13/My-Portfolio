@@ -48,7 +48,32 @@ export default function Hero() {
             </a>
           </div>
         </div>
-        <Terminal helloCount={helloCount} />
+
+        <div className="flex flex-col items-center justify-center gap-4">
+          <div className="relative flex items-center justify-center">
+            <div className="absolute inset-0 h-40 w-40 rounded-[30%_70%_65%_35%/42%_42%_58%_58%] bg-gradient-to-br from-violet/25 via-fuchsia/15 to-cyan/20 blur-3xl" />
+            <div className="relative flex h-36 w-36 items-center justify-center overflow-hidden rounded-[30%_70%_65%_35%/42%_42%_58%_58%] bg-[linear-gradient(135deg,rgba(168,85,247,0.20),rgba(236,72,153,0.08),rgba(34,211,238,0.12))] p-[1px] shadow-[0_24px_70px_rgba(124,58,237,0.3)]">
+              <div
+                className="flex h-full w-full items-center justify-center overflow-hidden"
+                style={{
+                  clipPath:
+                    "polygon(33% 0%, 67% 0%, 100% 28%, 100% 72%, 67% 100%, 33% 100%, 0% 72%, 0% 28%)",
+                }}
+              >
+                <img
+                  src="/profile.jpg"
+                  alt="Rounak Saha"
+                  className="h-full w-full object-cover scale-[1.12]"
+                  style={{
+                    objectPosition: "center center",
+                  }}
+                />
+              </div>
+            </div>
+          </div>
+
+          <Terminal helloCount={helloCount} />
+        </div>
       </div>
     </section>
   );

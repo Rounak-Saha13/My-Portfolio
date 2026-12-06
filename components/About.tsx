@@ -12,7 +12,7 @@ export default function About() {
               </span>
             </div>
             <div>
-              <b className="cyan-text block font-display text-2xl"> 5 </b>
+              <b className="cyan-text block font-display text-2xl"> 6 </b>
               <span className="text-sm text-muted">
                 Shipped full-stack projects
               </span>
@@ -25,14 +25,12 @@ export default function About() {
             </div>
           </div>
           <p className="max-w-[62ch] text-[1.04rem] text-[#D9D2EE]">
-            I&apos;m a full-stack developer working mainly in the MERN stack —
-            React on the front end, Node and Express on the back, MongoDB
-            (and sometimes MySQL, PostgreSQL or DynamoDB) underneath. Most of
-            my time goes into building secure REST APIs, wiring up
-            authentication, and integrating the third-party and AI services
-            that make a product actually useful. I care most about the parts
-            users never see: clean data models, sane auth, and APIs that hold
-            up.
+           I&apos;m a full-stack developer working mainly in the MERN stack, with
+            Python, SQL and AI integrations alongside it. Because I&apos;m open
+            to different paths, I keep a separate resume for each: Full-Stack,
+            Data Analyst, Python Developer, AI Engineer and Service Desk. Across
+            all of them I care most about the parts users never see: clean data
+            models, sane auth, and APIs that hold up.
           </p>
         </div>
       </div>

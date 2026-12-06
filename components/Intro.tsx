@@ -23,21 +23,6 @@ export default function Intro() {
       />
 
       <div className="relative mx-auto flex max-w-[680px] flex-col items-center">
-        {/* Photo */}
-        <div
-          className="mb-8 aspect-square h-36 w-36 shrink-0 overflow-hidden rounded-full"
-          style={{
-            border: "2px solid rgba(245,241,255,0.15)",
-            boxShadow: "0 0 40px rgba(124,58,237,0.3)",
-          }}
-        >
-          <img
-            src="/profile.jpg"
-            alt="Rounak Saha"
-            className="block h-full w-full object-cover object-[12%_center]"
-          />
-        </div>
-
         <p
           className="mb-3 text-[0.82rem] tracking-wide"
           style={{
